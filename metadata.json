@@ -1,0 +1,7 @@
+{
+  "name": "Sanskriti Marriage Biodata Maker",
+  "description": "A traditional and elegant marriage biodata creator for building professional and beautiful profiles with live preview and PDF export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
